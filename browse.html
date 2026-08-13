@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>NetFlex - Browse</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body class="browse-body">
+
+  <header class="browse-header" id="browseHeader">
+    <div class="header-inner container">
+      <div class="header-left">
+        <h1 class="logo small">NETFLEX</h1>
+        <nav class="main-nav">
+          <a href="#" class="active">Home</a>
+          <a href="#">TV Shows</a>
+          <a href="#">Movies</a>
+          <a href="#">New &amp; Popular</a>
+          <a href="#">My List</a>
+        </nav>
+      </div>
+      <div class="header-right">
+        <button class="icon-btn" aria-label="Search">🔍</button>
+        <label class="upload-btn" for="localVideoInput">⬆ Play a video from your computer</label>
+        <input type="file" id="localVideoInput" accept="video/*" hidden>
+        <span class="kids-link">Kids</span>
+        <button class="icon-btn" aria-label="Notifications">🔔</button>
+        <div class="profile-menu">
+          <img class="profile-avatar" src="https://api.dicebear.com/7.x/shapes/svg?seed=profile1" alt="Profile">
+          <span class="caret">▾</span>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <section class="hero-banner" id="heroBanner">
+    <div class="hero-banner-fade"></div>
+    <div class="hero-banner-content container">
+      <h2 id="heroTitle">Crimson Horizon</h2>
+      <p id="heroDesc">A disgraced pilot is pulled back into the sky for one last mission that could rewrite the fate of an empire in freefall.</p>
+      <div class="hero-actions">
+        <button class="btn btn-white" id="heroPlayBtn">▶ Play</button>
+        <button class="btn btn-gray" id="heroInfoBtn">ⓘ More Info</button>
+      </div>
+    </div>
+  </section>
+
+  <main class="rows-container">
+    <!-- rows injected by script.js -->
+  </main>
+
+  <footer class="landing-footer browse-footer">
+    <div class="container">
+      <div class="footer-links">
+        <a href="#">FAQ</a>
+        <a href="#">Help Center</a>
+        <a href="#">Terms of Use</a>
+        <a href="#">Privacy</a>
+        <a href="#">Cookie Preferences</a>
+        <a href="#">Corporate Information</a>
+      </div>
+      <p class="footer-note">Built as a college project — not affiliated with Netflix, Inc.</p>
+    </div>
+  </footer>
+
+  <!-- Modal -->
+  <div class="modal-overlay" id="modalOverlay">
+    <div class="modal-card" id="modalCard">
+      <button class="modal-close" id="modalClose">✕</button>
+      <div class="modal-media">
+        <img id="modalImg" src="" alt="">
+        <div class="modal-media-fade"></div>
+        <div class="modal-media-actions">
+          <button class="btn btn-white round-btn" id="modalPlayBtn"><span>▶</span> Play</button>
+        </div>
+      </div>
+      <div class="modal-body">
+        <div class="modal-meta">
+          <span class="match">98% Match</span>
+          <span id="modalYear">2024</span>
+          <span class="age-tag">16+</span>
+          <span id="modalSeasons">2 Seasons</span>
+        </div>
+        <p id="modalDesc"></p>
+        <p class="modal-cast"><span class="muted">Genre:</span> <span id="modalGenre"></span></p>
+      </div>
+    </div>
+  </div>
+
+  <!-- Video Player -->
+  <div class="player-overlay" id="playerOverlay">
+    <video id="playerVideo" controls autoplay></video>
+    <div class="player-top-bar">
+      <button class="player-back" id="playerClose">← Back</button>
+      <span class="player-title" id="playerTitle"></span>
+    </div>
+  </div>
+
+  <script src="data.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
